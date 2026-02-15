@@ -50,16 +50,15 @@ brew install chromedriver
 
 ## Installation
 
-### Step 1: Clone or Download the Project
+### Step 1: Clone the Repository
 
 ```bash
-cd /path/to/your/projects
-# If you have the project:
-cd mcp-rues
+# Clone from GitHub
+git clone https://github.com/rainermokros/rues.git
+cd rues
 
-# Or if cloning from git:
-git clone <repository-url> mcp-rues
-cd mcp-rues
+# Or download and extract
+# https://github.com/rainermokros/rues/archive/refs/heads/main.zip
 ```
 
 ### Step 2: Install Node.js Dependencies
@@ -110,7 +109,7 @@ Add the following:
   "mcpServers": {
     "rues": {
       "command": "node",
-      "args": ["/home/bigballs/project/mcp-rues/dist/server.js"],
+      "args": ["~/rues/dist/server.js"],
       "env": {
         "RUES_HEADLESS": "true",
         "RUES_TIMEOUT": "30000",
@@ -122,7 +121,14 @@ Add the following:
 }
 ```
 
-**Important:** Update the path `/home/bigballs/project/mcp-rues/dist/server.js` to match your actual project location.
+**Important:** Update the path `~/rues/dist/server.js` to match your actual project location. To find the full path:
+
+```bash
+# From your project directory:
+pwd
+# Example output: /home/username/rues
+# Then use: /home/username/rues/dist/server.js
+```
 
 ### For Claude Desktop (App)
 
