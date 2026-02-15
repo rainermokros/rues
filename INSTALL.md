@@ -9,6 +9,7 @@ Model Context Protocol (MCP) server for querying the Colombian Business Registry
 - [Configuration](#configuration)
 - [Usage](#usage)
 - [Available Tools](#available-tools)
+- [Optional: Install SKILL](#optional-install-skill-for-quick-commands)
 - [Troubleshooting](#troubleshooting)
 
 ---
@@ -261,6 +262,40 @@ Claude: I'll group the Kaizen companies by their location.
 - CALI / VALLE: 8 companies
 ...
 ```
+
+---
+
+## Optional: Install SKILL for Quick Commands
+
+The repository includes a **SKILL.md** file that provides convenience shortcuts for common RUES searches. This is optional but recommended for easier usage.
+
+### Install the SKILL
+
+```bash
+# Copy SKILL.md to your Claude Code skills directory
+mkdir -p ~/.config/claude-code/skills
+cp SKILL.md ~/.config/claude-code/skills/rues.md
+
+# Restart Claude Code to load the SKILL
+```
+
+### Using the SKILL
+
+Once installed, you can use quick shortcuts:
+
+```
+/rues Kaizen
+/rues Bancolombia
+/rues-details 900770772
+/rues-locations Grupo Nutresa
+```
+
+### SKILL Features
+
+- **Quick Search** - Type company names directly without extra commands
+- **Details Lookup** - Get full company information with NIT
+- **Location Analysis** - See geographic distribution
+- **Smart Suggestions** - Automatic alternatives and error handling
 
 ---
 
