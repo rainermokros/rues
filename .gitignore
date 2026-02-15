@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Cache and downloads
+/tmp/
+*.xlsx
+*.xls
+*.crdownload
+*.pyc
+
+# Test outputs
+test-*.js
+!test-scraper.js
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# DuckDB database
+*.db
+*.db-wal
+
+# Coverage
+coverage/
+
+# Misc
+.cache/

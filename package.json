@@ -1,0 +1,43 @@
+{
+  "name": "mcp-rues",
+  "version": "0.1.0",
+  "description": "MCP server for querying Colombian Business Registry (RUES)",
+  "type": "module",
+  "main": "dist/server.js",
+  "bin": {
+    "mcp-rues": "dist/server.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "watch": "tsc --watch",
+    "start": "node dist/server.js",
+    "dev": "tsc && node dist/server.js",
+    "test": "node --test dist/test/**/*.test.js"
+  },
+  "keywords": [
+    "mcp",
+    "rues",
+    "colombia",
+    "business",
+    "registry"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "cheerio": "^1.0.0",
+    "chromedriver": "^133.0.0",
+    "duckdb": "^1.4.4",
+    "selenium-webdriver": "^4.27.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "@types/selenium-webdriver": "^4.1.27",
+    "typescript": "^5.7.2"
+  }
+}
